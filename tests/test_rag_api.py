@@ -138,10 +138,10 @@ def test_fastapi_upload_list_and_query_flow() -> None:
     assert docs.status_code == 200
     assert docs.json()["documents"][0]["document_name"] == "test_paper.pdf"
 
-    # Query with citations
+    # Query with citations (M5 conventional RAG baseline)
     ans = client.post(
         "/api/query",
-        json={"question": "What is ASET?", "top_k": 1, "use_reranker": False},
+        json={"question": "What is ASET?", "top_k": 1, "use_reranker": False, "adaptive": False},
     )
     assert ans.status_code == 200
     body = ans.json()
