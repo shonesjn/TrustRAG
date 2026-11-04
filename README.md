@@ -13,7 +13,7 @@ TrustRAG is a RAG system that evaluates the quality and sufficiency of retrieved
     .\.venv\Scripts\python.exe research/experiments/m1_semantic_search.py --query "How do machines understand text?"
     ```
 
-- **M2 — Document ingestion and chunking** *(Current)*
+- **M2 — Document ingestion and chunking**
   - PDF extraction (`PyMuPDF`), regex text cleaning, and fixed/recursive overlapping chunking with page & document metadata (`backend/app/ingestion/`).
   - Run the M2 demo:
     ```powershell
@@ -22,4 +22,15 @@ TrustRAG is a RAG system that evaluates the quality and sufficiency of retrieved
   - Run ingestion tests:
     ```powershell
     .\.venv\Scripts\pytest.exe tests/test_ingestion.py
+    ```
+
+- **M4 — Hybrid retrieval and reranking** *(Current)*
+  - Dense FAISS search, sparse BM25 search, Reciprocal Rank Fusion (RRF), Cross-Encoder reranking (`backend/app/retrieval/`), and Recall@K / MRR / nDCG evaluation (`backend/app/evaluation/metrics.py`).
+  - Run the M4 comparison demo:
+    ```powershell
+    .\.venv\Scripts\python.exe research/experiments/m4_hybrid_retrieval.py
+    ```
+  - Run retrieval tests:
+    ```powershell
+    .\.venv\Scripts\pytest.exe tests/test_retrieval.py
     ```
