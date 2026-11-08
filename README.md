@@ -35,7 +35,7 @@ TrustRAG is a RAG system that evaluates the quality and sufficiency of retrieved
     .\.venv\Scripts\pytest.exe tests/test_retrieval.py
     ```
 
-- **M5 — Basic RAG and LLM integration** *(Current)*
+- **M5 — Basic RAG and LLM integration**
   - Conventional RAG baseline with grounded prompting, source attribution, Ollama & Hugging Face LLM clients (`backend/app/generation/`), and FastAPI backend (`backend/app/main.py`, `backend/app/api/`).
   - Run the FastAPI server (from `backend/`):
     ```powershell
@@ -45,6 +45,30 @@ TrustRAG is a RAG system that evaluates the quality and sufficiency of retrieved
     ```powershell
     .\.venv\Scripts\python.exe research/experiments/m5_basic_rag.py --pdf "D:\Downloads\Paper 1.pdf" --query "What is ASET?" --show-prompt
     ```
+
+- **M6 — Evidence sufficiency and contradiction detection**
+  - NLI entailment/contradiction/neutral scoring (`cross-encoder/nli-deberta-v3-small`), cross-passage consistency analysis, and sufficiency classification (`backend/app/evidence/`).
+  - Run the M6 demo:
+    ```powershell
+    .\.venv\Scripts\python.exe research/experiments/m6_evidence_eval.py
+    ```
+
+- **M7 — Confidence estimation and calibration**
+  - 12-signal feature extractor (`backend/app/confidence/feature_extractor.py`), Logistic Regression / Random Forest / XGBoost confidence estimators (`confidence_model.py`), and Platt/Isotonic calibration with ECE & Brier score (`calibration.py`).
+  - Run the M7 benchmark:
+    ```powershell
+    .\.venv\Scripts\python.exe research/experiments/m7_confidence_calibration.py
+    ```
+
+- **M8 — Adaptive retrieval and abstention**
+  - `DecisionEngine` and `TrustRAGPipeline` (`backend/app/confidence/decision_engine.py`) choosing between `answer`, `retrieve_again`, `abstain`, and `conflict`.
+
+- **M9 — Experimental evaluation and research validation**
+  - Risk-coverage & AURC (`backend/app/evaluation/risk_coverage.py`), 6-baseline & ablation runner (`experiment_runner.py`), and matplotlib plots in `research/plots/`.
+
+- **M10 — Full application (FastAPI + React)** *(Current)*
+  - Start backend (from `backend/`): `..\.venv\Scripts\uvicorn.exe app.main:app --reload`
+  - Start frontend (from `frontend/`): `npm run dev`
   - Run all tests:
     ```powershell
     .\.venv\Scripts\pytest.exe tests/ -v

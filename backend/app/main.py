@@ -1,4 +1,4 @@
-"""FastAPI entry point for TrustRAG (Milestone 5 conventional RAG baseline)."""
+"""FastAPI entry point for TrustRAG (Adaptive Confidence-Aware RAG)."""
 
 from __future__ import annotations
 
@@ -6,20 +6,17 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.api.documents import router as documents_router
+from app.api.evaluation import router as evaluation_router
 from app.api.query import router as query_router
 from app.config import settings
 
 
-def create_app(retriever=None, generator=None) -> FastAPI:
-    """Create and configure the FastAPI application.
-
-    Optional `retriever` and `generator` arguments allow injecting lightweight
-    fakes in tests without loading Hugging Face models.
-    """
+def create_app(retriever=None, generator=None, pipeline=None) -> FastAPI:
+    """Create and configure the FastAPI application."""
     app = FastAPI(
         title="TrustRAG API",
-        description="Confidence-Aware Adaptive Retrieval-Augmented Generation (M5 baseline).",
-        version="0.5.0",
+        description="Confidence-Aware Adaptive Retrieval-Augmented Generation.",
+        version="1.0.0",
     )
 
     app.add_middleware(
@@ -32,6 +29,7 @@ def create_app(retriever=None, generator=None) -> FastAPI:
 
     app.state.retriever = retriever
     app.state.generator = generator
+    app.state.pipeline = pipeline
 
     def get_retriever():
         if app.state.retriever is None:
@@ -60,8 +58,25 @@ def create_app(retriever=None, generator=None) -> FastAPI:
             app.state.generator = AnswerGenerator(llm_client=llm_client)
         return app.state.generator
 
+    def get_pipeline():
+        if app.state.pipeline is None:
+            from app.confidence import DecisionEngine, FeatureExtractor, TrustRAGPipeline
+            from app.evidence import EvidenceSufficiencyEvaluator, NLIChecker
+
+            nli = NLIChecker()
+            evaluator = EvidenceSufficiencyEvaluator(nli_checker=nli)
+            app.state.pipeline = TrustRAGPipeline(
+                retriever=get_retriever(),
+                generator=get_generator(),
+                evidence_evaluator=evaluator,
+                feature_extractor=FeatureExtractor(),
+                decision_engine=DecisionEngine(),
+            )
+        return app.state.pipeline
+
     app.state.get_retriever = get_retriever
     app.state.get_generator = get_generator
+    app.state.get_pipeline = get_pipeline
 
     @app.get("/health", tags=["system"])
     def health() -> dict[str, object]:
@@ -76,13 +91,14 @@ def create_app(retriever=None, generator=None) -> FastAPI:
             "llm_provider": settings.llm_provider,
             "llm_model": (
                 settings.hf_llm_model
-                if settings.llm_provider == "huggingface"
+                if app.state.generator is None and settings.llm_provider == "huggingface"
                 else settings.ollama_model
             ),
         }
 
     app.include_router(documents_router)
     app.include_router(query_router)
+    app.include_router(evaluation_router)
     return app
 
 
