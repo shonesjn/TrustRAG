@@ -1,0 +1,14 @@
+# TrustRAG
+
+**Confidence-Aware Adaptive Retrieval-Augmented Generation**
+
+TrustRAG is a RAG system that evaluates the quality and sufficiency of retrieved evidence, estimates whether a question can be answered reliably, and decides whether to **Answer**, **Retrieve** again, or **Abstain**.
+
+## Milestones
+
+- **M1 — Foundation: Python, NLP and RAG fundamentals** *(Current)*
+  - Embedding-based semantic search over 5 sentences using `sentence-transformers`, `numpy`, and `scikit-learn`.
+  - Run the M1 demo:
+    ```powershell
+    .\.venv\Scripts\python.exe research/experiments/m1_semantic_search.py --query "How do machines understand text?"
+    ```
