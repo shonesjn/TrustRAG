@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from typing import Literal, Protocol
 
@@ -11,6 +12,16 @@ from app.generation.answer_generator import AnswerGenerator, SourceReference
 from app.retrieval.models import RetrievedChunk
 
 DecisionType = Literal["answer", "retrieve_again", "abstain", "conflict"]
+
+_REFUSAL_RE = re.compile(
+    r"\b(?:insufficient information|does not contain|not mentioned|cannot determine|cannot answer|no information|not provided)\b",
+    re.IGNORECASE,
+)
+
+
+def is_refusal_text(text: str | None) -> bool:
+    """Return True if the LLM output explicitly states it lacks enough information."""
+    return bool(text and _REFUSAL_RE.search(text))
 
 
 class _Retriever(Protocol):
@@ -92,12 +103,23 @@ class DecisionEngine:
         confidence: float,
         evidence: EvidenceAssessment,
         attempt: int = 1,
+        is_refusal: bool = False,
     ) -> tuple[DecisionType, str]:
         """Choose the adaptive action for the current attempt."""
         if evidence.status == "contradictory" or evidence.consistency.has_contradiction:
             return (
                 "conflict",
                 "Retrieved passages contain conflicting claims; flagging conflict instead of guessing.",
+            )
+        if is_refusal:
+            if attempt < self.max_retrieval_attempts and confidence >= self.retrieve_threshold:
+                return (
+                    "retrieve_again",
+                    "LLM indicated insufficient context; expanding retrieval to verify.",
+                )
+            return (
+                "abstain",
+                "Generated response indicates insufficient context; abstaining instead of answering.",
             )
         if confidence >= self.answer_threshold and evidence.status == "sufficient":
             return (
@@ -176,6 +198,7 @@ class TrustRAGPipeline:
                 confidence=confidence,
                 evidence=evidence,
                 attempt=attempt,
+                is_refusal=is_refusal_text(rag_answer.answer),
             )
 
             if decision == "retrieve_again":

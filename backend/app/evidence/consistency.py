@@ -55,7 +55,7 @@ class ConsistencyAnalyzer:
     def __init__(
         self,
         nli_checker: _NLIPredictor,
-        contradiction_threshold: float = 0.50,
+        contradiction_threshold: float = 0.65,
     ) -> None:
         self.nli_checker = nli_checker
         self.contradiction_threshold = contradiction_threshold

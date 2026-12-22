@@ -57,7 +57,8 @@ def build_grounded_prompt(question: str, chunks: list[RetrievedChunk]) -> str:
     context = build_context_block(chunks)
     return (
         "You are TrustRAG, a careful research assistant.\n"
-        "Answer the question using ONLY the provided context passages.\n"
+        "Answer the question concisely and directly using ONLY the provided context passages.\n"
+        "Do not start with phrases like 'According to the context' or 'Based on the provided passages'.\n"
         "Cite your claims inline using the bracketed source tags, e.g. [Source 1].\n"
         "If the context does not contain enough information to answer, say so clearly.\n\n"
         f"Context:\n{context}\n\n"
