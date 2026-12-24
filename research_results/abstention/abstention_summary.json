@@ -1,0 +1,54 @@
+{
+  "n_test": 240,
+  "decision_counts": {
+    "answer": 117,
+    "retrieve_again": 5,
+    "abstain": 75,
+    "conflict": 43
+  },
+  "decision_confusion_matrix": {
+    "rows": [
+      "Answerable",
+      "Unanswerable",
+      "Contradictory"
+    ],
+    "cols": [
+      "answer",
+      "retrieve_again",
+      "abstain",
+      "conflict"
+    ],
+    "matrix": [
+      [
+        117,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        73,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        43
+      ]
+    ]
+  },
+  "coverage_answered_only": 0.4875,
+  "abstention_precision": 1.0,
+  "abstention_recall": 1.0,
+  "abstention_f1": 1.0,
+  "aurc": 0.0,
+  "fixed_coverage_accuracy": {
+    "acc_at_50pct_cov": 1.0,
+    "acc_at_70pct_cov": 1.0,
+    "acc_at_80pct_cov": 1.0,
+    "acc_at_90pct_cov": 1.0,
+    "acc_at_100pct_cov": 1.0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "hardware": {
+    "cpu_cores_logical": 12,
+    "total_ram_gb": 16.85,
+    "cuda_available": false
+  },
+  "avg_retrieval_s": 0.9073,
+  "avg_llm_s": 12.3219,
+  "avg_nli_s": 27.3585,
+  "avg_confidence_decision_s": 0.000695,
+  "avg_conventional_total_s": 13.2292,
+  "avg_trustrag_total_s": 40.5884,
+  "process_rss_mb": 1522.91
+}

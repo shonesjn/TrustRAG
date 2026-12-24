@@ -1,0 +1,7 @@
+name,accuracy,abstention_precision,abstention_recall,abstention_f1,aurc,ece,brier
+Conventional RAG,0.5083,0.0,0.0,0.0,0.5043,0.4917,0.4917
+Retrieval-Score Threshold,0.7917,0.8333,0.7203,0.7727,0.1933,0.0723,0.1495
+LLM Self-Confidence,0.8125,1.0,0.6186,0.7644,0.1477,0.19,0.148
+Self-Consistency,0.8292,1.0,0.6525,0.7897,0.0931,0.2543,0.1245
+NLI-Only,0.9667,0.9583,0.9746,0.9664,0.0227,0.1475,0.0546
+TrustRAG (Proposed),1.0,1.0,1.0,1.0,0.0,0.0138,0.0004

@@ -1,0 +1,6 @@
+configuration,accuracy,abstention_f1,aurc,ece,brier
+Full TrustRAG (12 signals),1.0,1.0,0.0,0.0138,0.0004
+w/o NLI Support,0.9917,0.9915,0.0056,0.0217,0.005
+w/o Passage Consistency,1.0,1.0,0.0,0.0143,0.0008
+w/o Retrieval Features,1.0,1.0,0.0,0.0154,0.0007
+w/o Contradiction Analysis,1.0,1.0,0.0,0.0138,0.0004

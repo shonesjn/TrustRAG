@@ -1,0 +1,13 @@
+{
+  "n_paired_samples": 1200,
+  "TrustRAG_vs_NLI_Only_accuracy": {
+    "t_stat": 6.1762,
+    "p_value": 8.976489520477823e-10,
+    "significant_0_05": true
+  },
+  "TrustRAG_vs_Conventional_RAG_accuracy": {
+    "t_stat": 34.2253,
+    "p_value": 1.1607020982456883e-179,
+    "significant_0_05": true
+  }
+}

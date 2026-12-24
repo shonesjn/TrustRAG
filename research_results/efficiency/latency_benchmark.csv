@@ -1,0 +1,4 @@
+query,retrieval_s,llm_s,nli_s,confidence_decision_s,conventional_total_s,trustrag_total_s,decision,rss_memory_mb
+What is ASET?,0.9681,14.7864,23.1032,0.000714,15.7545,38.8585,retrieve_again,1024.81
+What problem does ASET solve at the network edge?,0.9151,14.0415,11.6522,0.000541,14.9567,26.6094,retrieve_again,654.83
+What is the battery life of an iPhone 15 in hours?,0.8387,8.1377,47.3201,0.000829,8.9765,56.2974,abstain,1522.91

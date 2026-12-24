@@ -1,0 +1,81 @@
+method,query_id,query,relevant_ids,top10_ids,mrr,recall@1,precision@1,ndcg@1,recall@3,precision@3,ndcg@3,recall@5,precision@5,ndcg@5,recall@10,precision@10,ndcg@10
+BM25,1,What is the proposed irrigation mechanism?,c01,c01;c09;c04;c16;c18;c02;c03;c05;c06;c07,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+BM25,2,How do wireless sensors send field measurements to the hub?,c05,c05;c01;c16;c18;c20;c19;c02;c10;c13;c03,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+BM25,3,How is water saved on uneven or sloped farmland?,c02,c09;c02;c01;c17;c19;c03;c04;c05;c06;c07,0.5,0.0,0.0,0.0,1.0,0.3333,0.6309,1.0,0.2,0.6309,1.0,0.1,0.6309
+BM25,4,When does the system inject fertilizer into the water supply?,c07,c01;c16;c18;c15;c07;c02;c03;c04;c05;c06,0.2,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.2,0.3869,1.0,0.1,0.3869
+BM25,5,How are crops monitored from space for water shortage?,c06,c14;c01;c17;c08;c02;c03;c04;c05;c06;c07,0.1111,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.1,0.301
+BM25,6,How do evapotranspiration schedules decide daily watering length?,c03,c03;c08;c01;c02;c04;c05;c06;c07;c09;c10,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+BM25,7,Why does flood irrigation waste water and nutrients?,c04,c04;c01;c02;c03;c05;c06;c07;c08;c09;c10,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+BM25,8,Where is monsoon rainwater stored for dry seasons?,c08,c08;c09;c17;c14;c01;c02;c03;c04;c05;c06,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+BM25,9,What is ASET and what learning method does it use?,c09,c09;c11;c01;c02;c03;c04;c05;c06;c07;c08,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+BM25,10,Why do static edge scheduling policies struggle with bursty traffic?,c10,c10;c09;c05;c01;c02;c03;c04;c06;c07;c08,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+BM25,11,How does Double DQN improve Q-value estimation?,c11,c11;c01;c02;c03;c04;c05;c06;c07;c08;c09,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+BM25,12,How does Reciprocal Rank Fusion combine BM25 and dense rankings?,c12,c12;c01;c02;c03;c04;c05;c06;c07;c08;c09,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+BM25,13,Why are cross-encoders more accurate than bi-encoders for reranking?,c13,c13;c17;c08;c14;c01;c02;c03;c04;c05;c06,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+BM25,14,Which library extracts PDF text with page numbers?,c14,c14;c05;c01;c02;c03;c04;c06;c07;c08;c09,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+BM25,15,What three classes does DeBERTa NLI predict?,c15,c15;c01;c02;c03;c04;c05;c06;c07;c08;c09,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+BM25,16,What does Expected Calibration Error measure?,c16,c16;c18;c01;c02;c03;c04;c05;c06;c07;c08,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+BM25,17,How does selective prediction reduce error risk?,c17,c17;c11;c16;c18;c02;c01;c03;c04;c05;c06,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+BM25,18,What is the mathematical definition of Brier score?,c18,c18;c09;c20;c12;c05;c16;c01;c02;c03;c04,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+BM25,19,How does Platt scaling calibrate model probabilities?,c19,c19;c15;c18;c01;c02;c03;c04;c05;c06;c07,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+BM25,20,How do blockchain case diaries prevent record tampering?,c20,c20;c01;c02;c03;c04;c05;c06;c07;c08;c09,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+FAISS_Dense,1,What is the proposed irrigation mechanism?,c01,c01;c04;c03;c02;c08;c07;c06;c05;c15;c09,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+FAISS_Dense,2,How do wireless sensors send field measurements to the hub?,c05,c05;c18;c16;c07;c01;c10;c02;c03;c17;c04,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+FAISS_Dense,3,How is water saved on uneven or sloped farmland?,c02,c04;c01;c02;c08;c03;c06;c07;c18;c19;c11,0.3333,0.0,0.0,0.0,1.0,0.3333,0.5,1.0,0.2,0.5,1.0,0.1,0.5
+FAISS_Dense,4,When does the system inject fertilizer into the water supply?,c07,c01;c03;c04;c07;c08;c02;c06;c05;c18;c16,0.25,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.2,0.4307,1.0,0.1,0.4307
+FAISS_Dense,5,How are crops monitored from space for water shortage?,c06,c01;c06;c08;c03;c04;c07;c02;c05;c16;c18,0.5,0.0,0.0,0.0,1.0,0.3333,0.6309,1.0,0.2,0.6309,1.0,0.1,0.6309
+FAISS_Dense,6,How do evapotranspiration schedules decide daily watering length?,c03,c03;c08;c01;c02;c06;c04;c05;c07;c10;c16,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+FAISS_Dense,7,Why does flood irrigation waste water and nutrients?,c04,c04;c08;c01;c03;c02;c06;c07;c09;c05;c15,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+FAISS_Dense,8,Where is monsoon rainwater stored for dry seasons?,c08,c08;c03;c04;c02;c01;c06;c18;c05;c16;c19,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+FAISS_Dense,9,What is ASET and what learning method does it use?,c09,c09;c19;c18;c12;c11;c13;c04;c14;c06;c17,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+FAISS_Dense,10,Why do static edge scheduling policies struggle with bursty traffic?,c10,c10;c09;c11;c05;c02;c03;c04;c14;c13;c12,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+FAISS_Dense,11,How does Double DQN improve Q-value estimation?,c11,c11;c18;c17;c13;c10;c12;c19;c09;c16;c15,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+FAISS_Dense,12,How does Reciprocal Rank Fusion combine BM25 and dense rankings?,c12,c12;c13;c18;c19;c09;c17;c14;c11;c08;c10,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+FAISS_Dense,13,Why are cross-encoders more accurate than bi-encoders for reranking?,c13,c13;c12;c18;c19;c16;c17;c15;c11;c10;c09,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+FAISS_Dense,14,Which library extracts PDF text with page numbers?,c14,c14;c13;c18;c06;c02;c20;c01;c10;c15;c12,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+FAISS_Dense,15,What three classes does DeBERTa NLI predict?,c15,c15;c18;c19;c17;c13;c16;c06;c09;c03;c11,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+FAISS_Dense,16,What does Expected Calibration Error measure?,c16,c16;c18;c19;c06;c03;c17;c11;c02;c14;c08,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+FAISS_Dense,17,How does selective prediction reduce error risk?,c17,c17;c16;c18;c11;c19;c10;c12;c15;c09;c13,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+FAISS_Dense,18,What is the mathematical definition of Brier score?,c18,c18;c12;c13;c16;c19;c15;c09;c17;c03;c02,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+FAISS_Dense,19,How does Platt scaling calibrate model probabilities?,c19,c19;c18;c16;c12;c09;c11;c10;c17;c07;c15,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+FAISS_Dense,20,How do blockchain case diaries prevent record tampering?,c20,c20;c14;c17;c18;c07;c12;c05;c16;c11;c13,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_RRF,1,What is the proposed irrigation mechanism?,c01,c01;c04;c03;c02;c09;c08;c07;c06;c05;c18,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_RRF,2,How do wireless sensors send field measurements to the hub?,c05,c05;c18;c16;c01;c10;c02;c20;c07;c03;c04,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_RRF,3,How is water saved on uneven or sloped farmland?,c02,c01;c02;c04;c03;c09;c19;c08;c06;c07;c17,0.5,0.0,0.0,0.0,1.0,0.3333,0.6309,1.0,0.2,0.6309,1.0,0.1,0.6309
+Hybrid_RRF,4,When does the system inject fertilizer into the water supply?,c07,c01;c03;c07;c04;c16;c18;c02;c08;c06;c05,0.3333,0.0,0.0,0.0,1.0,0.3333,0.5,1.0,0.2,0.5,1.0,0.1,0.5
+Hybrid_RRF,5,How are crops monitored from space for water shortage?,c06,c01;c08;c03;c06;c04;c02;c07;c05;c14;c17,0.25,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.2,0.4307,1.0,0.1,0.4307
+Hybrid_RRF,6,How do evapotranspiration schedules decide daily watering length?,c03,c03;c08;c01;c02;c04;c06;c05;c07;c10;c09,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_RRF,7,Why does flood irrigation waste water and nutrients?,c04,c04;c01;c02;c03;c08;c06;c05;c07;c09;c10,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_RRF,8,Where is monsoon rainwater stored for dry seasons?,c08,c08;c03;c02;c01;c04;c09;c17;c14;c06;c05,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_RRF,9,What is ASET and what learning method does it use?,c09,c09;c11;c04;c12;c03;c06;c01;c13;c19;c18,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_RRF,10,Why do static edge scheduling policies struggle with bursty traffic?,c10,c10;c09;c05;c02;c03;c11;c04;c01;c06;c14,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_RRF,11,How does Double DQN improve Q-value estimation?,c11,c11;c10;c13;c03;c12;c05;c09;c18;c01;c17,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_RRF,12,How does Reciprocal Rank Fusion combine BM25 and dense rankings?,c12,c12;c13;c09;c02;c08;c01;c18;c05;c11;c14,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_RRF,13,Why are cross-encoders more accurate than bi-encoders for reranking?,c13,c13;c17;c08;c14;c12;c18;c16;c19;c11;c10,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_RRF,14,Which library extracts PDF text with page numbers?,c14,c14;c02;c01;c06;c13;c10;c18;c05;c08;c04,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_RRF,15,What three classes does DeBERTa NLI predict?,c15,c15;c03;c06;c04;c01;c09;c18;c13;c02;c17,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_RRF,16,What does Expected Calibration Error measure?,c16,c16;c18;c03;c06;c02;c01;c11;c08;c19;c04,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_RRF,17,How does selective prediction reduce error risk?,c17,c17;c16;c11;c18;c02;c03;c10;c12;c04;c09,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_RRF,18,What is the mathematical definition of Brier score?,c18,c18;c12;c09;c16;c13;c02;c03;c20;c05;c04,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_RRF,19,How does Platt scaling calibrate model probabilities?,c19,c19;c18;c15;c09;c04;c12;c03;c07;c02;c16,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_RRF,20,How do blockchain case diaries prevent record tampering?,c20,c20;c07;c05;c14;c01;c12;c17;c04;c02;c11,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,1,What is the proposed irrigation mechanism?,c01,c01;c04;c07;c03;c08;c02;c16;c09;c06;c14,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,2,How do wireless sensors send field measurements to the hub?,c05,c05;c07;c06;c02;c10;c14;c04;c01;c16;c13,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,3,How is water saved on uneven or sloped farmland?,c02,c02;c01;c04;c08;c03;c17;c06;c05;c16;c09,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,4,When does the system inject fertilizer into the water supply?,c07,c07;c01;c04;c08;c03;c02;c09;c16;c18;c17,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,5,How are crops monitored from space for water shortage?,c06,c01;c06;c08;c02;c03;c07;c04;c17;c05;c14,0.5,0.0,0.0,0.0,1.0,0.3333,0.6309,1.0,0.2,0.6309,1.0,0.1,0.6309
+Hybrid_Rerank,6,How do evapotranspiration schedules decide daily watering length?,c03,c03;c01;c08;c02;c10;c04;c07;c09;c14;c05,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,7,Why does flood irrigation waste water and nutrients?,c04,c04;c01;c08;c02;c03;c14;c06;c07;c09;c17,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,8,Where is monsoon rainwater stored for dry seasons?,c08,c08;c04;c06;c03;c01;c14;c07;c02;c09;c05,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,9,What is ASET and what learning method does it use?,c09,c09;c11;c13;c07;c16;c01;c18;c12;c04;c17,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,10,Why do static edge scheduling policies struggle with bursty traffic?,c10,c10;c09;c03;c02;c11;c17;c07;c14;c18;c16,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,11,How does Double DQN improve Q-value estimation?,c11,c11;c18;c17;c16;c12;c13;c19;c02;c10;c09,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,12,How does Reciprocal Rank Fusion combine BM25 and dense rankings?,c12,c12;c18;c13;c01;c15;c19;c17;c11;c14;c16,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,13,Why are cross-encoders more accurate than bi-encoders for reranking?,c13,c13;c16;c11;c02;c10;c18;c12;c07;c17;c19,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,14,Which library extracts PDF text with page numbers?,c14,c14;c13;c20;c02;c04;c01;c15;c08;c07;c18,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,15,What three classes does DeBERTa NLI predict?,c15,c15;c17;c18;c16;c19;c10;c12;c09;c06;c13,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,16,What does Expected Calibration Error measure?,c16,c16;c18;c19;c10;c17;c07;c09;c02;c11;c06,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,17,How does selective prediction reduce error risk?,c17,c17;c16;c18;c11;c02;c10;c19;c09;c15;c07,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,18,What is the mathematical definition of Brier score?,c18,c18;c16;c12;c09;c15;c17;c04;c02;c01;c19,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,19,How does Platt scaling calibrate model probabilities?,c19,c19;c18;c15;c16;c12;c10;c13;c17;c14;c11,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
+Hybrid_Rerank,20,How do blockchain case diaries prevent record tampering?,c20,c20;c17;c10;c13;c07;c11;c14;c02;c03;c18,1.0,1.0,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.1,1.0
