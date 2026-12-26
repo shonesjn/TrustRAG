@@ -1,0 +1,4 @@
+dataset,supporting_recall_at_3,citation_precision_ans,citation_recall_ans
+squad_v2,1.0,0.7,0.7
+hotpotqa,0.775,0.6,0.3
+controlled_contradiction,1.0,N/A,N/A

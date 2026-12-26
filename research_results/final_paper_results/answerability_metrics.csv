@@ -1,0 +1,4 @@
+scope,accuracy,precision,recall,f1,specificity,balanced_accuracy,support
+overall_prob_0.50,0.875,0.8,1.0,0.8889,0.75,0.875,24
+answerable_class_1,0.875,0.8,1.0,0.8889,0.75,0.875,12
+unanswerable_class_0,0.875,1.0,0.75,0.8571,1.0,0.875,12

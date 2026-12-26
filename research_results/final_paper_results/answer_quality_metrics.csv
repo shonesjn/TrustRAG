@@ -1,0 +1,4 @@
+dataset,total_questions,answerable_questions,non_refusal_answerable,normalized_em_all_ans,token_f1_all_ans,token_f1_non_refusal,answer_correctness_semantic
+squad_v2,40,20,19,0.0,0.3551,0.3641,N/A
+hotpotqa,20,20,20,0.0,0.1777,0.1777,N/A
+controlled_contradiction,20,0,0,N/A,N/A,N/A,N/A

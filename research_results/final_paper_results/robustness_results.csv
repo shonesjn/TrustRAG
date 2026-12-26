@@ -1,0 +1,8 @@
+scenario,expected_decision,before_decision,actual_decision,confidence,passed
+1_missing_evidence,abstain,abstain,abstain,0.1992,True
+2_irrelevant_passages,abstain,abstain,abstain,0.2526,True
+3_contradictory_evidence,conflict,conflict,conflict,0.4278,True
+4_misleading_evidence,abstain,answer,abstain,0.8771,True
+5_partial_evidence,abstain_or_retrieve,conflict,abstain,0.1415,True
+6_noisy_fragmented_pdf,answer,answer,answer,0.9758,True
+7_multi_hop_question,answer,abstain,abstain,0.3393,False

@@ -1,0 +1,9 @@
+stage,avg_latency_s,notes
+document_processing_pdf,N/A,Not timed separately in efficiency_summary.json
+hybrid_retrieval_plus_reranking,0.9073,Combined FAISS + BM25 + RRF + CrossEncoder
+reranking_only,N/A,Included in hybrid_retrieval_plus_reranking
+nli_and_consistency,27.3585,cross-encoder/nli-deberta-v3-small on CPU
+confidence_and_decision,0.000695,12-feature extraction + heuristic/model
+llm_generation,12.3219,Ollama llama3.2:latest on CPU
+conventional_rag_total,13.2292,Retrieval + LLM
+trustrag_total,40.5884,Retrieval + LLM + NLI + Confidence
